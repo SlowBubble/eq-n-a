@@ -1,222 +1,164 @@
 export const stories = [
 `
-What makes you happy?
-Great question.
-Playing with my brother|makes me happy.
+How do you feel|when you go to the playground?
+I feel excited|when I go to the playground.
+Why is that?
+Because I like to|go down the slide.
 `,
 `
-What makes you sad?
-Great question.
-Falling down on the ground|makes me sad.
+How do you feel|when you see a rainbow?
+I feel happy|when I see a rainbow.
+Why is that?
+Because rainbows|are beautiful and colorful.
 `,
 `
-What do you like to eat for breakfast?
-Great question.
-I like to eat apples|for breakfast.
+How do you feel|when you eat ice cream?
+I feel joyful|when I eat ice cream.
+Why is that?
+Because ice cream|tastes sweet and cold.
 `,
 `
-What do you like to eat for lunch?
-Great question.
-I like to eat eggs|for lunch.
+How do you feel|when you hear thunder?
+I feel scared|when I hear thunder.
+Why is that?
+Because thunder|is loud and surprising.
 `,
 `
-What is your favorite color?
-Great question.
-My favorite color is blue.
+How do you feel|when you read a book?
+I feel calm|when I read a book.
+Why is that?
+Because reading|helps me relax and imagine.
 `,
 `
-What do you like to do on weekends?
-Great question.
-I like to ride my scooter|on weekends.
+How do you feel|when you help a friend?
+I feel proud|when I help a friend.
+Why is that?
+Because helping|makes me feel good inside.
 `,
 `
-What is your favorite animal?
-Great question.
-My favorite animals are cats
+How do you feel|when you lose your sunglasses?
+I feel sad|when I lose my sunglasses.
+Why is that?
+Because I miss|wearing my sunglasses.
 `,
 `
-What do you want to be when you grow up?
-Great question.
-I want to be a teacher|when I grow up.
+How do you feel|when you draw a picture?
+I feel creative|when I draw a picture.
+Why is that?
+Because drawing|lets me show my ideas.
 `,
 `
-What games do you like to play?
-Great question.
-Hide and seek|is my favorite game.
+How do you feel|when you see a puppy?
+I feel scared|when I see a puppy.
+Why is that?
+Because I am afraid|that it will jump up on me.
 `,
 `
-What is your favorite season?
-Great question.
-My favorite season is summer.
+How do you feel|when you wake up early?
+I feel sleepy|when I wake up early.
+Why is that?
+Because I want|to sleep more.
 `,
 `
-What makes you laugh?
-Great question.
-Funny jokes|make me laugh.
+How do you feel|when grandma visits me?
+I feel loved|when grandma visits me.
+Why is that?
+Because grandma|gives me hugs and stories.
 `,
 `
-What is your favorite book?
-Great question.
-The Cat in the Hat|is my favorite book.
+How do you feel|when you build with blocks?
+I feel smart|when I build with blocks.
+Why is that?
+Because building|is fun and challenging.
 `,
 `
-What do you like to drink after dinner?
-Great question.
-I like to drink kefir|after dinner.
+How do you feel|when you sing a song?
+I feel happy|when I sing a song.
+Why is that?
+Because singing|makes me smile.
 `,
 `
-What is your favorite place?
-Great question.
-My favorite place is the playground.
+How do you feel|when you ride a bike?
+I feel free|when I ride a bike.
+Why is that?
+Because biking|lets me go fast.
 `,
 `
-What is your favorite hobby?
-Great question.
-Drawing pictures|is my favorite hobby.
+How do you feel|when you plant a seed?
+I feel hopeful|when I plant a seed.
+Why is that?
+Because seeds|grow into plants.
 `,
 `
-What scares you the most?
-Great question.
-Small dogs scare me the most.
+How do you feel|when you watch cartoons?
+I feel entertained|when I watch cartoons.
+Why is that?
+Because cartoons|are funny and silly.
 `,
 `
-What do you like to do after school?
-Great question.
-I like to play with my brother|after school.
+How do you feel|when you go swimming?
+I feel refreshed|when I go swimming.
+Why is that?
+Because I like the feeling|of submerging in water.
 `,
 `
-What is your favorite movie?
-Great question.
-My favorite movie is frozen.
+How do you feel|when you eat vegetables?
+I feel healthy|when I eat vegetables.
+Why is that?
+Because vegetables|are good for me.
 `,
 `
-What makes you proud?
-Great question.
-Helping others|makes me proud.
+How do you feel|when you see fireworks?
+I feel amazed|when I see fireworks.
+Why is that?
+Because fireworks|are bright and colorful.
 `,
 `
-What do you like about rainy days?
-Great question.
-I like jumping in puddles|on rainy days.
+How do you feel|when you finish a puzzle?
+I feel accomplished|when I finish a puzzle.
+Why is that?
+Because puzzles|are tricky but fun.
 `,
 `
-What is your favorite sport?
-Great question.
-My favorite sport is running.
+How do you feel|when you visit the zoo?
+I feel curious|when I visit the zoo.
+Why is that?
+Because I like|to see different animals.
 `,
 `
-What do you like about school?
-Great question.
-I like learning new things|at school.
+How do you feel|when you wear new shoes?
+I feel special|when I wear new shoes.
+Why is that?
+Because new shoes|make me feel fancy.
 `,
 `
-What is your favorite toy?
-Great question.
-My favorite toy is the baby doll.
+How do you feel|when you share your toys?
+I feel generous|when I share my toys.
+Why is that?
+Because sharing|makes my friends happy.
 `,
 `
-What do you dream about?
-Great question.
-I dream about flying in the sky.
+How do you feel|when you see snow?
+I feel excited|when I see snow.
+Why is that?
+Because I like to|make a snowman.
 `,
 `
-What is your favorite dessert?
-Great question.
-Chocolate ice cream|is my favorite dessert.
+How do you feel|when you get a hug?
+I feel safe|when I get a hug.
+Why is that?
+Because hugs|make me feel loved.
 `,
 `
-What do you like to do in the morning?
-Great question.
-I like to stretch and yawn|in the morning.
+How do you feel|when you hear music?
+I feel cheerful|when I hear music.
+Why is that?
+Because music|makes me want to dance.
 `,
 `
-What makes you excited?
-Great question.
-Going to birthday parties|makes me excited.
+How do you feel|when you go camping?
+I feel adventurous|when I go camping.
+Why is that?
+Because camping|is something new and fun.
 `,
-`
-What do you like about winter?
-Great question.
-Making snowmen|is what I like about winter.
-`,
-`
-What is your favorite musical instrument?
-Great question.
-The piano|is my favorite instrument.
-`,
-`
-What do you like about the beach?
-Great question.
-Building sandcastles|is what I like at the beach.
-`,
-`
-What is your favorite dinner?
-Great question.
-Spaghetti and meatballs|is my favorite dinner.
-`,
-`
-What do you like about birthdays?
-Great question.
-Blowing out candles|is what I like about birthdays.
-`,
-`
-What makes you feel brave?
-Great question.
-Helping smaller kids|makes me feel brave.
-`,
-`
-What do you like about spring?
-Great question.
-Seeing flowers bloom|is what I like about spring.
-`,
-`
-What is your favorite subject?
-Great question.
-Art class|is my favorite subject.
-`,
-`
-What do you like about camping?
-Great question.
-Roasting marshmallows|is what I like about camping.
-`,
-`
-What makes you feel special?
-Great question.
-Getting hugs from mom|makes me feel special.
-`,
-`
-What do you like about autumn?
-Great question.
-Jumping in leaf piles|is what I like about autumn.
-`,
-`
-What is your favorite holiday?
-Great question.
-Christmas|is my favorite holiday.
-`,
-`
-What do you like about the zoo?
-Great question.
-Watching the monkeys play|is what I like at the zoo.
-`,
-`
-What makes you feel peaceful?
-Great question.
-Listening to soft music|makes me feel peaceful.
-`,
-`
-What do you like about gardening?
-Great question.
-Watching plants grow|is what I like about gardening.
-`,
-`
-What is your favorite smell?
-Great question.
-Fresh baked cookies|is my favorite smell.
-`,
-`
-What do you like about nighttime?
-Great question.
-Counting stars in the sky|is what I like about nighttime.
-`
 ];
